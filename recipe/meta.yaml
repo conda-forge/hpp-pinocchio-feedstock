@@ -10,7 +10,7 @@ source:
   sha256: 4d6a13753418d1497665668513f0ae424bd60a93d97838a8a3a8bcb50ac7899a
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win]
   run_exports:
     - {{ pin_subpackage(name|lower, max_pin='x.x.x') }}
